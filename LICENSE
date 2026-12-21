@@ -5267,7 +5267,7 @@ do
 
 		if __lqOzI then
 
-			if __lqOzI.esp.Highlight then pcall(function() __lqOzI.esp.Highlight:Destroy() end) end
+			if __lqOzI.esp and __lqOzI.esp.Highlight then pcall(function() __lqOzI.esp.Highlight:Destroy() end) end
 
 			espActivePlayers[IOxz0I0] = nil
 
@@ -5569,7 +5569,7 @@ do
 
 		local IlvvIlv0_0x = I_qIxv0vq()
 
-		espActivePlayers[vx__O_0zO_I] = { IlvvIlv0_0x = IlvvIlv0_0x }
+		espActivePlayers[vx__O_0zO_I] = { esp = IlvvIlv0_0x }
 
 		x1Iqll1(vx__O_0zO_I, IlvvIlv0_0x)
 
@@ -6325,7 +6325,7 @@ lI1qv0qlxI.MouseButton1Click:Connect(function() if not tileSuppress["aimbot"] th
 
 lx1vv01I1.MouseButton1Click:Connect(function() _q0q_v(not isAntiRagdollEnabled) end)
 
-vIOvxl__O.MouseButton1Click:Connect(function() I1v1qIvz(not isEspEnabled) end)
+vIOvxl__O.Activated:Connect(function() I1v1qIvz(not isEspEnabled) end)
 
 I0x_1_lqO_0.MouseButton1Click:Connect(function() l01l1Iv(not Steal.AutoStealEnabled) end)
 
